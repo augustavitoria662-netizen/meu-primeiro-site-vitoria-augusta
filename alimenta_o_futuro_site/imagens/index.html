@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alimente o Futuro — Fome Zero e Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo" id="inicio">
+        <a class="logo" href="#inicio">
+            <span class="logo-folha">✳</span>
+            <span>alimente<br><strong>o futuro</strong></span>
+        </a>
+
+        <nav>
+            <a href="#sobre">O projeto</a>
+            <a href="#agricultura">Agricultura</a>
+            <a href="#atitudes">O que podemos fazer</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+
+        <a class="link-topo" href="#atitudes">Participe <span>↗</span></a>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-texto">
+                <p class="sobretitulo">ODS 2 · FOME ZERO E AGRICULTURA SUSTENTÁVEL</p>
+                <h1>Comida na mesa.<br><em>Futuro no campo.</em></h1>
+                <p class="chamada">A fome não se resolve apenas produzindo mais. Também precisamos distribuir melhor, evitar desperdícios e cuidar de quem planta.</p>
+                <a class="botao" href="#sobre">Entenda o assunto <span>↓</span></a>
+            </div>
+            <p class="legenda-foto">Produzir com cuidado é parte da solução.</p>
+        </section>
+
+        <section class="introducao secao" id="sobre">
+            <div class="numero-secao">01 / ENTENDA</div>
+            <div class="introducao-conteudo">
+                <div>
+                    <h2>O que é o <span>ODS 2?</span></h2>
+                    <p>O segundo Objetivo de Desenvolvimento Sustentável da ONU tem uma meta importante: acabar com a fome, melhorar a nutrição e incentivar uma agricultura que respeite o meio ambiente.</p>
+                </div>
+                <aside class="nota">
+                    <span class="nota-titulo">Em poucas palavras</span>
+                    <p>Todo mundo precisa ter acesso a alimentos suficientes, seguros e nutritivos — hoje e no futuro.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="temas secao" id="agricultura">
+            <div class="cabecalho-secao">
+                <div class="numero-secao">02 / POR QUE ISSO IMPORTA</div>
+                <h2>Não é só sobre plantar.</h2>
+                <p>O caminho até uma alimentação melhor envolve várias partes da sociedade.</p>
+            </div>
+
+            <div class="grade-temas">
+                <article class="tema tema-grande">
+                    <img src="imagens/agricultura.jpg" alt="Pequenas mudas crescendo na terra">
+                    <div class="tema-texto">
+                        <span class="tema-numero">01</span>
+                        <h3>Produzir sem esgotar a terra</h3>
+                        <p>A agricultura sustentável busca usar água e solo com responsabilidade, preservando os recursos naturais.</p>
+                    </div>
+                </article>
+
+                <article class="tema">
+                    <img src="imagens/alimentacao.jpg" alt="Alimentos frescos variados">
+                    <div class="tema-texto">
+                        <span class="tema-numero">02</span>
+                        <h3>Alimento de qualidade</h3>
+                        <p>Ter comida disponível é importante, mas ela também precisa ser nutritiva e chegar às pessoas.</p>
+                    </div>
+                </article>
+
+                <article class="tema">
+                    <img src="imagens/combate-fome.jpg" alt="Mãos segurando um coração">
+                    <div class="tema-texto">
+                        <span class="tema-numero">03</span>
+                        <h3>Combater a fome</h3>
+                        <p>O acesso à alimentação depende também de renda, oportunidades e políticas públicas.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="desperdicio">
+            <div class="desperdicio-foto"></div>
+            <div class="desperdicio-texto">
+                <div class="numero-secao">03 / UM HÁBITO QUE PODE MUDAR</div>
+                <h2>O alimento também merece respeito depois de chegar em casa.</h2>
+                <p>Planejar as compras, armazenar os alimentos corretamente e aproveitar as sobras são atitudes simples que ajudam a diminuir o desperdício.</p>
+                <a href="#atitudes" class="link-seta">Veja algumas atitudes <span>→</span></a>
+            </div>
+        </section>
+
+        <section class="atitudes secao" id="atitudes">
+            <div class="numero-secao">04 / COMECE POR PERTO</div>
+            <div class="atitudes-layout">
+                <div>
+                    <h2>O que podemos fazer no dia a dia?</h2>
+                    <p class="texto-apoio">Não existe uma única solução. Mas algumas escolhas, quando viram hábito, ajudam bastante.</p>
+                </div>
+                <ul class="lista-atitudes">
+                    <li><span>01</span> Comprar apenas o necessário e planejar as refeições.</li>
+                    <li><span>02</span> Aproveitar os alimentos e evitar jogar comida fora.</li>
+                    <li><span>03</span> Valorizar feiras, pequenos produtores e agricultura familiar.</li>
+                    <li><span>04</span> Compartilhar informações e apoiar iniciativas contra a fome.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="quiz secao" id="quiz">
+            <div class="quiz-intro">
+                <div class="numero-secao">05 / TESTE SEUS CONHECIMENTOS</div>
+                <h2>Você entendeu a ideia?</h2>
+                <p>Uma pergunta rápida sobre o ODS 2.</p>
+            </div>
+            <div class="quiz-caixa">
+                <p class="pergunta">Qual é o principal objetivo do ODS 2?</p>
+                <label><input type="radio" name="resposta" value="errada"> Proteger os oceanos.</label>
+                <label><input type="radio" name="resposta" value="certa"> Acabar com a fome e promover agricultura sustentável.</label>
+                <label><input type="radio" name="resposta" value="errada"> Aumentar a produção de produtos industrializados.</label>
+                <button type="button" id="verificar">Conferir resposta</button>
+                <p id="resultado" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="logo" href="#inicio">
+            <span class="logo-folha">✳</span>
+            <span>alimente<br><strong>o futuro</strong></span>
+        </a>
+        <p>Um futuro sem fome começa com escolhas de hoje.</p>
+        <a href="https://brasil.un.org/pt-br/sdgs/2" target="_blank" rel="noopener">Conheça o ODS 2 na ONU ↗</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
