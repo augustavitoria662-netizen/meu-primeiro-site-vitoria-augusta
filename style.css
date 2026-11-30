@@ -1,0 +1,529 @@
+/* Estilo do site Alimente o Futuro
+   As cores e os espaços foram mantidos simples para facilitar as edições. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f2e9;
+    color: #203b2d;
+}
+
+/* CABEÇALHO */
+.topo {
+    min-height: 78px;
+    padding: 12px 5%;
+    background: #102d21;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #f7f5e9;
+    text-decoration: none;
+    font-size: 17px;
+    line-height: 0.95;
+    letter-spacing: -0.5px;
+}
+
+.logo strong {
+    font-size: 21px;
+}
+
+.logo-folha {
+    color: #a6c96d;
+    font-size: 39px;
+}
+
+nav {
+    display: flex;
+    gap: 27px;
+    flex-wrap: wrap;
+}
+
+nav a,
+.link-topo {
+    color: #f7f5e9;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover,
+.link-topo:hover {
+    color: #b9d98a;
+}
+
+.link-topo {
+    border: 1px solid #9dbb73;
+    border-radius: 3px;
+    padding: 10px 14px;
+}
+
+/* ABERTURA */
+.banner {
+    min-height: 470px;
+    padding: 65px 7%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(9, 31, 21, 0.94) 0%, rgba(9, 31, 21, 0.78) 42%, rgba(9, 31, 21, 0.05) 100%),
+        url("imagens/fundo-principal.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.banner-texto {
+    max-width: 660px;
+}
+
+.sobretitulo,
+.numero-secao {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #668a4d;
+}
+
+.sobretitulo {
+    color: #c5df9e;
+    margin-bottom: 19px;
+}
+
+.banner h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 6vw, 70px);
+    font-weight: normal;
+    line-height: 1.02;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.banner h1 em {
+    color: #c2dc91;
+    font-weight: normal;
+}
+
+.chamada {
+    max-width: 490px;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #f0f0e8;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: inline-block;
+    background: #c1d98d;
+    color: #173523;
+    text-decoration: none;
+    padding: 13px 19px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+.botao:hover {
+    background: #d2e6a9;
+}
+
+.legenda-foto {
+    position: absolute;
+    right: 5%;
+    bottom: 18px;
+    font-size: 11px;
+    color: white;
+    text-shadow: 0 1px 4px #000;
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 75px 8%;
+}
+
+.introducao {
+    background: #f5f2e9;
+}
+
+.introducao-conteudo {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+    margin-top: 23px;
+}
+
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    letter-spacing: -0.7px;
+}
+
+.introducao h2,
+.atitudes h2,
+.quiz h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.12;
+    margin-bottom: 17px;
+}
+
+.introducao h2 span {
+    color: #668a4d;
+}
+
+.introducao-conteudo > div > p {
+    max-width: 690px;
+    color: #4c5b4e;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.nota {
+    background: #e7e8d8;
+    border-left: 4px solid #8da96a;
+    padding: 23px 25px;
+    transform: rotate(1deg);
+}
+
+.nota-titulo {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #66804f;
+}
+
+.nota p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    line-height: 1.45;
+}
+
+/* CARDS COM TAMANHOS DIFERENTES */
+.temas {
+    background: #e9eadf;
+}
+
+.cabecalho-secao {
+    max-width: 620px;
+    margin-bottom: 32px;
+}
+
+.cabecalho-secao h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    margin: 13px 0;
+}
+
+.cabecalho-secao > p {
+    color: #586657;
+    line-height: 1.6;
+}
+
+.grade-temas {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.tema {
+    background: #f8f6ee;
+    border-bottom: 3px solid #9eae7e;
+}
+
+.tema-grande {
+    margin-top: 30px;
+}
+
+.tema img {
+    width: 100%;
+    height: 190px;
+    display: block;
+    object-fit: cover;
+}
+
+.tema-grande img {
+    height: 250px;
+}
+
+.tema-texto {
+    padding: 20px;
+}
+
+.tema-numero {
+    color: #829c61;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.tema h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.tema p {
+    color: #566257;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+/* DESTAQUE SOBRE DESPERDÍCIO */
+.desperdicio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #183b2b;
+    color: #f5f2e9;
+}
+
+.desperdicio-foto {
+    min-height: 350px;
+    background: url("imagens/reciclagem.jpg") center / cover no-repeat;
+}
+
+.desperdicio-texto {
+    padding: 55px 10%;
+    align-self: center;
+}
+
+.desperdicio-texto .numero-secao {
+    color: #b7d18c;
+    margin-bottom: 17px;
+}
+
+.desperdicio-texto h2 {
+    font-size: clamp(29px, 3.5vw, 41px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.desperdicio-texto p {
+    color: #e1e8dc;
+    line-height: 1.75;
+    margin-bottom: 22px;
+}
+
+.link-seta {
+    color: #c6df9a;
+    text-decoration: none;
+    border-bottom: 1px solid #c6df9a;
+    padding-bottom: 5px;
+    font-size: 14px;
+}
+
+/* LISTA DE AÇÕES */
+.atitudes {
+    background: #f5f2e9;
+}
+
+.atitudes-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    margin-top: 20px;
+}
+
+.texto-apoio {
+    max-width: 360px;
+    color: #657064;
+    line-height: 1.7;
+}
+
+.lista-atitudes {
+    list-style: none;
+}
+
+.lista-atitudes li {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 16px 0;
+    border-bottom: 1px solid #d8d9ce;
+    line-height: 1.5;
+}
+
+.lista-atitudes li:first-child {
+    border-top: 1px solid #d8d9ce;
+}
+
+.lista-atitudes span {
+    color: #829c61;
+    font-size: 12px;
+    font-weight: bold;
+    padding-top: 3px;
+}
+
+/* QUIZ */
+.quiz {
+    background: #e9eadf;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.quiz-intro h2 {
+    margin-top: 15px;
+}
+
+.quiz-intro p {
+    color: #657064;
+}
+
+.quiz-caixa {
+    background: #fffdf6;
+    padding: 27px;
+    border: 1px solid #dedfd2;
+}
+
+.pergunta {
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.quiz-caixa label {
+    display: block;
+    padding: 9px 0;
+    color: #475548;
+    line-height: 1.4;
+}
+
+.quiz-caixa input {
+    margin-right: 8px;
+    accent-color: #547d3e;
+}
+
+.quiz-caixa button {
+    margin-top: 16px;
+    padding: 12px 18px;
+    border: 0;
+    background: #244a32;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quiz-caixa button:hover {
+    background: #396844;
+}
+
+#resultado {
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+footer {
+    background: #102d21;
+    color: #f7f5e9;
+    padding: 28px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p {
+    color: #d8dfd1;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+footer > a:last-child {
+    color: #c6df9a;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* TELAS MENORES */
+@media (max-width: 850px) {
+    .topo {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .introducao-conteudo,
+    .atitudes-layout,
+    .quiz {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .grade-temas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .tema-grande {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 560px) {
+    .banner {
+        min-height: 500px;
+        padding: 45px 7%;
+        background-position: 65% center;
+    }
+
+    .banner h1 {
+        font-size: 43px;
+    }
+
+    .chamada {
+        font-size: 15px;
+    }
+
+    .secao {
+        padding: 52px 7%;
+    }
+
+    .grade-temas,
+    .desperdicio {
+        grid-template-columns: 1fr;
+    }
+
+    .tema-grande img,
+    .tema img {
+        height: 190px;
+    }
+
+    .desperdicio-foto {
+        min-height: 230px;
+    }
+
+    .desperdicio-texto {
+        padding: 40px 7%;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .legenda-foto {
+        right: 7%;
+    }
+}
